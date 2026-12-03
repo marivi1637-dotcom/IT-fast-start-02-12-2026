@@ -10,6 +10,7 @@ body {
 
 .card a {
   color: #5d5dff;
+  text-decoration: underline;
 }
 .card {
   box-sizing: border-box;
@@ -32,5 +33,9 @@ body {
   border-radius: 8px;
 }
 .card a {
+  display: block;
+  margin-top: 16px;
+  text-align: right;
   color: #5d5dff;
+  text-decoration: underline;
 }
