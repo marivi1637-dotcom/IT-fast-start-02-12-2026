@@ -1,39 +1,36 @@
-body
-{
-    text-align: center;
-    color: #909090;
-  
+body {
+  text-align: center;
+  color: #909090;
 }
 .card h1,
 .card h2,
-.card h3{
-    color:#000
+.card h3 {
+  color: #000;
 }
 
-{
-    color: #5d5dff;
+.card a {
+  color: #5d5dff;
 }
-.card
-{
-    box-sizing: border-box;
+.card {
+  box-sizing: border-box;
 }
-.card
-{   width: 400px;
-    padding: 16px;
-    border-radius: 16px; box-shadow: 0 0 30px #32326440;
-    margin: 0 auto;
-    
+.card {
+  width: 400px;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px #32326440;
+  margin: 0 auto;
 }
-.card p:first-of-type
-{
-   color:#909090
+.card p:first-of-type {
+  color: #909090;
 }
-.card img
-{   display: block;
-    width: 100%;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-    border-radius: 8px;
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 8px;
 }
-.card a
-{color:#5d5dff;}
+.card a {
+  color: #5d5dff;
+}
